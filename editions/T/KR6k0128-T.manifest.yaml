@@ -19,466 +19,208 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6k0128_000-T.yaml, hash: 'sha256:57a9e854140f9a9be6f04f5c2c35a0fefb99cb1b32bf411ec3353470e7ec64ce'}
-  - {seq: 2, filename: KR6k0128_002-T.yaml, hash: 'sha256:4ddafad45553f57e8b7e3e564bf35bc68b162e3c4ab9d0658f65d12def7f2fc2'}
-  - {seq: 3, filename: KR6k0128_003-T.yaml, hash: 'sha256:53932f61a6d3ec6c79b0c85c9bb60442f63813df9f7c9c16af4764ad9f5fede1'}
-  - {seq: 4, filename: KR6k0128_004-T.yaml, hash: 'sha256:e0a439d78d0569e61ad407ab59ac212deee9a3df9f8a8b16170f0bdb46e0473a'}
-  - {seq: 5, filename: KR6k0128_005-T.yaml, hash: 'sha256:a6bea83241cc3c1f29dbf288196632d1ce0e6b838a7f9706262f41474d717c6c'}
-  - {seq: 6, filename: KR6k0128_006-T.yaml, hash: 'sha256:f92aa87c27277662abedd15b4f112f0c2baf5f2333b768c4dc014cb055a67e90'}
-  - {seq: 7, filename: KR6k0128_007-T.yaml, hash: 'sha256:01a0c5bb8337cba25a8db7dada259ca104f1de95bec2bc5d3e55311ce086ac07'}
-  - {seq: 8, filename: KR6k0128_008-T.yaml, hash: 'sha256:3eca27f0e22a445b94cb3559bc0c8d0b28e87e0f8c3205e52b6fffcb0249e2ae'}
-  - {seq: 9, filename: KR6k0128_009-T.yaml, hash: 'sha256:4d2fb1e6bf636ab931d49d44e4001ca22f249be96f5963a0d1830f1f41e6189d'}
-  - {seq: 10, filename: KR6k0128_010-T.yaml, hash: 'sha256:25c5086a02281589df368affe1a79e1eab9c2758936d9fb5d8aa92d9291513cd'}
-  - {seq: 11, filename: KR6k0128_011-T.yaml, hash: 'sha256:e5f98b1d08b40168ce9f0dadb8db6d8201da8661e173d57697d47362dc456c74'}
-  - {seq: 12, filename: KR6k0128_012-T.yaml, hash: 'sha256:594ba086c84aedd2e8ffeb2b03cfb1a5c032f9ea37a158fa37a4321674d14205'}
-  - {seq: 13, filename: KR6k0128_013-T.yaml, hash: 'sha256:f86af3327343374f9b4a288d6a2066e84f6d94cafafdf0961a02ecab7200010b'}
+  - {seq: 0, filename: KR6k0128_000-T.yaml, hash: 'sha256:97bb16f42800b6178c7c2835404d843467c0492c728708167c86e94ddf720f7e'}
+  - {seq: 2, filename: KR6k0128_002-T.yaml, hash: 'sha256:894e0b10ee2d4f5afb2b5da2c37337ce60fd0c71b0d018251cf35135c8ca985e'}
+  - {seq: 3, filename: KR6k0128_003-T.yaml, hash: 'sha256:adf00792bb8b050ac4a102e985b1d15a39de45033984c7454be0d0c18aa42d24'}
+  - {seq: 4, filename: KR6k0128_004-T.yaml, hash: 'sha256:c201eb1c941f8e47da5f9a416d50b3d371b98709144195091121ddb1501650a7'}
+  - {seq: 5, filename: KR6k0128_005-T.yaml, hash: 'sha256:481aff27d609281955141e8785ce005389cd188d76004720be5c1b15aaa63e7b'}
+  - {seq: 6, filename: KR6k0128_006-T.yaml, hash: 'sha256:2f26f827955e41966b1cf6b6e3e16f7a7d53c39f482cbc9c14c0e1e192e7df83'}
+  - {seq: 7, filename: KR6k0128_007-T.yaml, hash: 'sha256:3aefd5e91af241bbfa36d5f9ce6078e0352650ed04d313d1836385178b938b9b'}
+  - {seq: 8, filename: KR6k0128_008-T.yaml, hash: 'sha256:540b3d29d62959c8182bcfc03d7dd445d9ee27acfa7cf69b0fbb8792d0f99c65'}
+  - {seq: 9, filename: KR6k0128_009-T.yaml, hash: 'sha256:9b02ece9af61d83b35b2532480685c1034d11d4042b7d100076de1aa65bb4f4f'}
+  - {seq: 10, filename: KR6k0128_010-T.yaml, hash: 'sha256:eeb4b40c4db9705a2c67587ea64546d00b2632e521928cd9f2ecec3c23212343'}
+  - {seq: 11, filename: KR6k0128_011-T.yaml, hash: 'sha256:405d43bdf6125952b50f4a58b26204437c1351849a790ccfbe9b45a1ddb07db4'}
+  - {seq: 12, filename: KR6k0128_012-T.yaml, hash: 'sha256:32969765436a81e9043b80d263695c3b37da5a06fde5aa97c8fecc8e4316639d'}
+  - {seq: 13, filename: KR6k0128_013-T.yaml, hash: 'sha256:b0d07535d9ae87e4a4c06c0b738a5814c899f4c459a8eda9115ab62960f1d1e0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6k0128_000-T.markers.yaml, hash: 'sha256:c54bf2b294576faae067d9aaef37b81d6ea873aac53c0952dd16c6154675fe56'}
-  - {seq: 2, role: markers, filename: assets/KR6k0128_002-T.markers.yaml, hash: 'sha256:8effbb85129d88e0ca811d17a63bfa87a5e6a4185cbf9a3d1293779d06f60546'}
-  - {seq: 3, role: markers, filename: assets/KR6k0128_003-T.markers.yaml, hash: 'sha256:8291557d8a7e8cc92572237adfe93150232939229459bc9abe3aa1a157e521ba'}
-  - {seq: 4, role: markers, filename: assets/KR6k0128_004-T.markers.yaml, hash: 'sha256:c9e8efa6c6f0026a449003007c1eab9d4cd7f560a1ccfb51a68e851a5b9f54a2'}
-  - {seq: 5, role: markers, filename: assets/KR6k0128_005-T.markers.yaml, hash: 'sha256:f80ef88e08d985d06adf27e241132dae334a53dc24e38fca0a73cad6a4f6119e'}
-  - {seq: 6, role: markers, filename: assets/KR6k0128_006-T.markers.yaml, hash: 'sha256:ffa877afce59fcdf20e3e2c0e1ff853729a63813b090303de62c805b757daa68'}
-  - {seq: 7, role: markers, filename: assets/KR6k0128_007-T.markers.yaml, hash: 'sha256:d6370cd0a37db8cf4fb6a71c2c387fd541c234318e4abcd73ec62e81fcc6273a'}
-  - {seq: 8, role: markers, filename: assets/KR6k0128_008-T.markers.yaml, hash: 'sha256:ffce0982a9c44c61eb15c2017b6b08e552e7e95761d13b00d09b96a5cc284c7c'}
-  - {seq: 9, role: markers, filename: assets/KR6k0128_009-T.markers.yaml, hash: 'sha256:4dfe965050b69c8bafe0c40a7c084c9a6c85fbc139a54e78556e5f85d559f031'}
-  - {seq: 10, role: markers, filename: assets/KR6k0128_010-T.markers.yaml, hash: 'sha256:f4725f8260b0e3fc7a603c3494fa5a83cea449def5c2e86f7bc8d1a127ce5753'}
-  - {seq: 11, role: markers, filename: assets/KR6k0128_011-T.markers.yaml, hash: 'sha256:597239d66e17732d63024af6ebeeef0dbca82f7dcfb4230684f8cf304236cf97'}
-  - {seq: 12, role: markers, filename: assets/KR6k0128_012-T.markers.yaml, hash: 'sha256:09b371e34e057591503f8a19ab5d207fd8604463a17c16fcee1c2bb6aedad4a6'}
-  - {seq: 13, role: markers, filename: assets/KR6k0128_013-T.markers.yaml, hash: 'sha256:aba478d8fed9cccea80b19baa78d91db6ad16ad76df064bdda1bd8211951c422'}
+  - {seq: 0, role: markers, filename: assets/KR6k0128_000-T.markers.yaml, hash: 'sha256:72e4bbbe788be62555f3c3c4a729bc73222473795816b32ca2c577271d47f39c'}
+  - {seq: 2, role: markers, filename: assets/KR6k0128_002-T.markers.yaml, hash: 'sha256:c89cda07eeb457bd997aad30c210fd86138b338356e5710f05a0900a3ac720c8'}
+  - {seq: 3, role: markers, filename: assets/KR6k0128_003-T.markers.yaml, hash: 'sha256:b82da446982ff42000df8d32024eae7022855780aaf4b960528cecb9244c8db5'}
+  - {seq: 4, role: markers, filename: assets/KR6k0128_004-T.markers.yaml, hash: 'sha256:ebb25585d52e70467ab417e15f1e11bfc0ebd6ce0100538513bd4e7e73b1742d'}
+  - {seq: 5, role: markers, filename: assets/KR6k0128_005-T.markers.yaml, hash: 'sha256:ec510b06c1530b88a99ed7d8e4b94d49da68b981caff67e9f7b9a434a24b43f9'}
+  - {seq: 6, role: markers, filename: assets/KR6k0128_006-T.markers.yaml, hash: 'sha256:9a0d3d1755aafcfd99a0e9f30bee30a3cb8628c72d326a7c362a9be3b00268b4'}
+  - {seq: 7, role: markers, filename: assets/KR6k0128_007-T.markers.yaml, hash: 'sha256:2150417a15d13339b2cbc4918f0f8e651f0bd32f6add4c6d86a06c96897dec2a'}
+  - {seq: 8, role: markers, filename: assets/KR6k0128_008-T.markers.yaml, hash: 'sha256:5f3aa3ef0d4df439c1f2d7249adc2377d0cf537b9a878c82083a9930483f723c'}
+  - {seq: 9, role: markers, filename: assets/KR6k0128_009-T.markers.yaml, hash: 'sha256:3755a4b4959a6092cecb0a25e36bb3df298cb489aeab0c4ad38a0be370efe65e'}
+  - {seq: 10, role: markers, filename: assets/KR6k0128_010-T.markers.yaml, hash: 'sha256:b0bb16bfc9a8062e0dbb4f877f6d81c5f3567b2d9e56f0c25dad5d8c72c1e862'}
+  - {seq: 11, role: markers, filename: assets/KR6k0128_011-T.markers.yaml, hash: 'sha256:68eb4bdb60cbcc064c97722859c9c068a8c86f590ac2cce53fb0780918d990e2'}
+  - {seq: 12, role: markers, filename: assets/KR6k0128_012-T.markers.yaml, hash: 'sha256:94c53d29f73067b5f78259e4c85edb8a155d4ffc45942d0a3354bb705ae39c1f'}
+  - {seq: 13, role: markers, filename: assets/KR6k0128_013-T.markers.yaml, hash: 'sha256:38f5e1c53311d1e65ae2b24373bb9388f2e53055cc08e64886b438fcdabf3f99'}
 table_of_contents:
-- ref:
-    seq: 0
-    marker_id: KR6k0128_T_000-mulu-1
-    span:
-    - front
-    - 0
-    - 0
+- ref: {seq: 0, marker_id: KR6k0128_T_000-mulu-1, span: [front, 0, 0]}
   label: 四分律刪繁補闕行事鈔序
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6k0128_T_001a-juan-start
-    span:
-    - body
-    - 0
-    - 14641
+- ref: {seq: 2, marker_id: KR6k0128_T_001a-juan-start, span: [body, 0, 14642]}
   label: 四分律刪繁補闕行事鈔卷上
   type: juan
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6k0128_T_001a-mulu-1
-    span:
-    - body
-    - 86
-    - 86
+- ref: {seq: 2, marker_id: KR6k0128_T_001a-mulu-1, span: [body, 86, 86]}
   label: 1 標宗顯德篇(上一)
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6k0128_T_001a-mulu-2
-    span:
-    - body
-    - 3229
-    - 3229
+- ref: {seq: 2, marker_id: KR6k0128_T_001a-mulu-2, span: [body, 3229, 3229]}
   label: 2 集僧通局篇(上一)
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6k0128_T_001a-mulu-3
-    span:
-    - body
-    - 5464
-    - 5464
+- ref: {seq: 2, marker_id: KR6k0128_T_001a-mulu-3, span: [body, 5464, 5464]}
   label: 3 足數眾相篇(上一)
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6k0128_T_001a-mulu-4
-    span:
-    - body
-    - 7869
-    - 7869
+- ref: {seq: 2, marker_id: KR6k0128_T_001a-mulu-4, span: [body, 7869, 7869]}
   label: 4 受欲是非篇(上一)
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6k0128_T_001a-mulu-5
-    span:
-    - body
-    - 10210
-    - 10210
+- ref: {seq: 2, marker_id: KR6k0128_T_001a-mulu-5, span: [body, 10211, 10211]}
   label: 5 通辨羯磨篇(上一)
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6k0128_T_001b-juan-start
-    span:
-    - body
-    - 0
-    - 15238
+- ref: {seq: 3, marker_id: KR6k0128_T_001b-juan-start, span: [body, 0, 15238]}
   label: 四分律刪繁補闕行事鈔卷上之二
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6k0128_T_001b-mulu-1
-    span:
-    - body
-    - 0
-    - 0
+- ref: {seq: 3, marker_id: KR6k0128_T_001b-mulu-1, span: [body, 0, 0]}
   label: 6 結界方法篇(上二)
   type: mulu
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6k0128_T_001b-mulu-2
-    span:
-    - body
-    - 5687
-    - 5687
+- ref: {seq: 3, marker_id: KR6k0128_T_001b-mulu-2, span: [body, 5687, 5687]}
   label: 7 僧網大綱篇(上二)
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6k0128_T_001c-juan-start
-    span:
-    - body
-    - 0
-    - 14822
+- ref: {seq: 4, marker_id: KR6k0128_T_001c-juan-start, span: [body, 0, 14822]}
   label: 四分律刪繁補闕行事鈔卷上之三
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6k0128_T_001c-mulu-1
-    span:
-    - body
-    - 0
-    - 0
+- ref: {seq: 4, marker_id: KR6k0128_T_001c-mulu-1, span: [body, 0, 0]}
   label: 8 受戒緣集篇(上三)
   type: mulu
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6k0128_T_001c-mulu-2
-    span:
-    - body
-    - 9495
-    - 9495
+- ref: {seq: 4, marker_id: KR6k0128_T_001c-mulu-2, span: [body, 9495, 9495]}
   label: 9 師資相攝篇(上三)
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6k0128_T_001d-juan-start
-    span:
-    - body
-    - 0
-    - 17574
+- ref: {seq: 5, marker_id: KR6k0128_T_001d-juan-start, span: [body, 0, 17555]}
   label: 四分律刪繁補闕行事鈔卷上四
   type: juan
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6k0128_T_001d-mulu-1
-    span:
-    - body
-    - 0
-    - 0
+- ref: {seq: 5, marker_id: KR6k0128_T_001d-mulu-1, span: [body, 0, 0]}
   label: 10 說戒正儀篇(上四)
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6k0128_T_001d-mulu-2
-    span:
-    - body
-    - 5313
-    - 5313
+- ref: {seq: 5, marker_id: KR6k0128_T_001d-mulu-2, span: [body, 5313, 5313]}
   label: 11 安居策修篇(上四)
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6k0128_T_001d-mulu-3
-    span:
-    - body
-    - 11812
-    - 11812
+- ref: {seq: 5, marker_id: KR6k0128_T_001d-mulu-3, span: [body, 11793, 11793]}
   label: 12 自恣宗要篇(上四)
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6k0128_T_002a-juan-start
-    span:
-    - body
-    - 0
-    - 21720
+- ref: {seq: 6, marker_id: KR6k0128_T_002a-juan-start, span: [body, 0, 21719]}
   label: '四分律刪繁補闕行事鈔卷中
 
     著述者多立名標異'
   type: juan
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6k0128_T_002a-mulu-1
-    span:
-    - body
-    - 44
-    - 44
+- ref: {seq: 6, marker_id: KR6k0128_T_002a-mulu-1, span: [body, 44, 44]}
   label: 13 篇聚名報篇(中一)
   type: mulu
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6k0128_T_002a-mulu-2
-    span:
-    - body
-    - 5690
-    - 5690
+- ref: {seq: 6, marker_id: KR6k0128_T_002a-mulu-2, span: [body, 5691, 5691]}
   label: 14 隨戒釋相篇(中一-三)
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6k0128_T_002b-juan-start
-    span:
-    - body
-    - 0
-    - 20056
+- ref: {seq: 7, marker_id: KR6k0128_T_002b-juan-start, span: [body, 0, 20057]}
   label: 四分律刪繁補闕行事鈔卷中二
   type: juan
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6k0128_T_002c-juan-start
-    span:
-    - body
-    - 0
-    - 25379
+- ref: {seq: 8, marker_id: KR6k0128_T_002c-juan-start, span: [body, 0, 25380]}
   label: 四分律刪繁補闕行事鈔卷中之三
   type: juan
   level: 1
-- ref:
-    seq: 9
-    marker_id: KR6k0128_T_002d-juan-start
-    span:
-    - body
-    - 0
-    - 20344
+- ref: {seq: 9, marker_id: KR6k0128_T_002d-juan-start, span: [body, 0, 20346]}
   label: 四分律刪繁補闕行事鈔卷中四
   type: juan
   level: 1
-- ref:
-    seq: 9
-    marker_id: KR6k0128_T_002d-mulu-1
-    span:
-    - body
-    - 0
-    - 0
+- ref: {seq: 9, marker_id: KR6k0128_T_002d-mulu-1, span: [body, 0, 0]}
   label: 15 持犯方軌篇(中四)
   type: mulu
   level: 1
-- ref:
-    seq: 9
-    marker_id: KR6k0128_T_002d-mulu-2
-    span:
-    - body
-    - 7680
-    - 7680
+- ref: {seq: 9, marker_id: KR6k0128_T_002d-mulu-2, span: [body, 7681, 7681]}
   label: 16 懺六聚法篇(中四)
   type: mulu
   level: 1
-- ref:
-    seq: 10
-    marker_id: KR6k0128_T_003a-juan-start
-    span:
-    - body
-    - 0
-    - 20228
+- ref: {seq: 10, marker_id: KR6k0128_T_003a-juan-start, span: [body, 0, 20227]}
   label: '四分律刪繁補闕行事鈔卷下一
 
     注撰非少立名標顯'
   type: juan
   level: 1
-- ref:
-    seq: 10
-    marker_id: KR6k0128_T_003a-mulu-1
-    span:
-    - body
-    - 163
-    - 163
+- ref: {seq: 10, marker_id: KR6k0128_T_003a-mulu-1, span: [body, 163, 163]}
   label: 17 二衣總別篇(下一)
   type: mulu
   level: 1
-- ref:
-    seq: 11
-    marker_id: KR6k0128_T_003b-juan-start
-    span:
-    - body
-    - 0
-    - 17259
+- ref: {seq: 11, marker_id: KR6k0128_T_003b-juan-start, span: [body, 0, 17259]}
   label: 四分律刪繁補闕行事鈔卷下二
   type: juan
   level: 1
-- ref:
-    seq: 11
-    marker_id: KR6k0128_T_003b-mulu-1
-    span:
-    - body
-    - 0
-    - 0
+- ref: {seq: 11, marker_id: KR6k0128_T_003b-mulu-1, span: [body, 0, 0]}
   label: 18 四藥受淨篇(下二)
   type: mulu
   level: 1
-- ref:
-    seq: 11
-    marker_id: KR6k0128_T_003b-mulu-2
-    span:
-    - body
-    - 10999
-    - 10999
+- ref: {seq: 11, marker_id: KR6k0128_T_003b-mulu-2, span: [body, 10999, 10999]}
   label: 19 鉢器制聽篇(下二)
   type: mulu
   level: 1
-- ref:
-    seq: 11
-    marker_id: KR6k0128_T_003b-mulu-3
-    span:
-    - body
-    - 14744
-    - 14744
+- ref: {seq: 11, marker_id: KR6k0128_T_003b-mulu-3, span: [body, 14744, 14744]}
   label: 20 對施興治篇(下二)
   type: mulu
   level: 1
-- ref:
-    seq: 12
-    marker_id: KR6k0128_T_003c-juan-start
-    span:
-    - body
-    - 0
-    - 21108
+- ref: {seq: 12, marker_id: KR6k0128_T_003c-juan-start, span: [body, 0, 21111]}
   label: 四分律刪繁補闕行事鈔卷下之三
   type: juan
   level: 1
-- ref:
-    seq: 12
-    marker_id: KR6k0128_T_003c-mulu-1
-    span:
-    - body
-    - 0
-    - 0
+- ref: {seq: 12, marker_id: KR6k0128_T_003c-mulu-1, span: [body, 0, 0]}
   label: 21 頭陀行儀篇(下三)
   type: mulu
   level: 1
-- ref:
-    seq: 12
-    marker_id: KR6k0128_T_003c-mulu-2
-    span:
-    - body
-    - 3599
-    - 3599
+- ref: {seq: 12, marker_id: KR6k0128_T_003c-mulu-2, span: [body, 3599, 3599]}
   label: 22 僧像致敬篇(下三)
   type: mulu
   level: 1
-- ref:
-    seq: 12
-    marker_id: KR6k0128_T_003c-mulu-3
-    span:
-    - body
-    - 9170
-    - 9170
+- ref: {seq: 12, marker_id: KR6k0128_T_003c-mulu-3, span: [body, 9172, 9172]}
   label: 23 訃請設則篇(下三)
   type: mulu
   level: 1
-- ref:
-    seq: 12
-    marker_id: KR6k0128_T_003c-mulu-4
-    span:
-    - body
-    - 13346
-    - 13346
+- ref: {seq: 12, marker_id: KR6k0128_T_003c-mulu-4, span: [body, 13348, 13348]}
   label: 24 導俗化方篇(下三)
   type: mulu
   level: 1
-- ref:
-    seq: 12
-    marker_id: KR6k0128_T_003c-mulu-5
-    span:
-    - body
-    - 19246
-    - 19246
+- ref: {seq: 12, marker_id: KR6k0128_T_003c-mulu-5, span: [body, 19249, 19249]}
   label: 25 主客相待篇(下三)
   type: mulu
   level: 1
-- ref:
-    seq: 13
-    marker_id: KR6k0128_T_003d-juan-start
-    span:
-    - body
-    - 0
-    - 20558
+- ref: {seq: 13, marker_id: KR6k0128_T_003d-juan-start, span: [body, 0, 20557]}
   label: 四分律刪繁補闕行事鈔卷下之四
   type: juan
   level: 1
-- ref:
-    seq: 13
-    marker_id: KR6k0128_T_003d-mulu-1
-    span:
-    - body
-    - 0
-    - 0
+- ref: {seq: 13, marker_id: KR6k0128_T_003d-mulu-1, span: [body, 0, 0]}
   label: 26 瞻病送終篇(下四)
   type: mulu
   level: 1
-- ref:
-    seq: 13
-    marker_id: KR6k0128_T_003d-mulu-2
-    span:
-    - body
-    - 3798
-    - 3798
+- ref: {seq: 13, marker_id: KR6k0128_T_003d-mulu-2, span: [body, 3798, 3798]}
   label: 27 諸雜要行篇(下四)
   type: mulu
   level: 1
-- ref:
-    seq: 13
-    marker_id: KR6k0128_T_003d-mulu-3
-    span:
-    - body
-    - 8073
-    - 8073
+- ref: {seq: 13, marker_id: KR6k0128_T_003d-mulu-3, span: [body, 8071, 8071]}
   label: 28 沙彌別行篇(下四)
   type: mulu
   level: 1
-- ref:
-    seq: 13
-    marker_id: KR6k0128_T_003d-mulu-4
-    span:
-    - body
-    - 13095
-    - 13095
+- ref: {seq: 13, marker_id: KR6k0128_T_003d-mulu-4, span: [body, 13094, 13094]}
   label: 29 尼眾別行篇(下四)
   type: mulu
   level: 1
-- ref:
-    seq: 13
-    marker_id: KR6k0128_T_003d-mulu-5
-    span:
-    - body
-    - 18244
-    - 18244
+- ref: {seq: 13, marker_id: KR6k0128_T_003d-mulu-5, span: [body, 18243, 18243]}
   label: 30 諸部別行篇(下四)
   type: mulu
   level: 1
-hash: sha256:096a7e3e161dd44866a3372c4efc882e15da3329acdb8622963ade43ab0c62ac
+hash: sha256:d7239ad398f2033bfdc10dff2c50792184705c2d537a3e170dad8bff6cf0538f
